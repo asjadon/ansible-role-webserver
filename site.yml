@@ -1,0 +1,7 @@
+---
+- name: Deploy Webserver using Role
+  hosts: web
+  become: yes
+
+  roles:
+    - webserver

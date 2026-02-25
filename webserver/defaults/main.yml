@@ -1,0 +1,6 @@
+---
+# defaults file for webserver
+apache_package: httpd
+apache_service: httpd
+web_root: /var/www/html
+index_message: "Welcome from Ansible Role"
